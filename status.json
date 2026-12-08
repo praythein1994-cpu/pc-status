@@ -1,8 +1,8 @@
 {
   "hostname": "aeonpc",
-  "checked_at": "11:55 PM, 08/12/2026",
-  "checked_at_iso": "2026-12-08T17:25:04Z",
-  "uptime": "up 9 hours, 24 minutes",
+  "checked_at": "12:00 AM, 09/12/2026",
+  "checked_at_iso": "2026-12-08T17:30:05Z",
+  "uptime": "up 9 hours, 29 minutes",
   "tailscale": "active",
   "tailscale_ip": "100.126.157.98",
   "source": "pc-heartbeat"
