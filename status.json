@@ -1,8 +1,8 @@
 {
   "hostname": "aeonpc",
-  "checked_at": "02:20 AM, 13/12/2026",
-  "checked_at_iso": "2026-12-12T19:50:04Z",
-  "uptime": "up 1 day, 35 minutes",
+  "checked_at": "02:25 AM, 13/12/2026",
+  "checked_at_iso": "2026-12-12T19:55:09Z",
+  "uptime": "up 1 day, 40 minutes",
   "tailscale": "active",
   "tailscale_ip": "100.126.157.98",
   "battery_percent": 100,
