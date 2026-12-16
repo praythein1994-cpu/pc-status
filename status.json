@@ -1,11 +1,11 @@
 {
   "hostname": "aeonpc",
-  "checked_at": "12:45 PM, 16/12/2026",
-  "checked_at_iso": "2026-12-16T06:15:05Z",
-  "uptime": "up 1 hour, 3 minutes",
+  "checked_at": "12:50 PM, 16/12/2026",
+  "checked_at_iso": "2026-12-16T06:20:05Z",
+  "uptime": "up 1 hour, 8 minutes",
   "tailscale": "active",
   "tailscale_ip": "100.126.157.98",
-  "battery_percent": 92,
+  "battery_percent": 93,
   "battery_status": "Charging",
   "ac_online": true,
   "source": "pc-heartbeat"
